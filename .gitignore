@@ -1,0 +1,3 @@
+# local database and install marker: each computer creates its own with install.php
+data/
+.DS_Store
