@@ -6,7 +6,19 @@ SkyOps is one working information system for Air Astana. Passengers book and pay
 
 All customers, orders and stock in the system are made-up demo data. Payments run in test mode: no card is entered and no money is charged.
 
-## 1. How to open it
+## Live demo
+
+**https://sky-ops.site.je**
+
+Anyone can open the link on a phone or laptop and sign in with one of the demo accounts below (password **demo2026**). No sign-up is needed. All visitors share one database, so a ticket bought by a passenger shows up for staff and the manager straight away.
+
+| Role | Login |
+|---|---|
+| Passenger | aruzhan.kairatova@gmail.com |
+| Staff | daniyar.ops@outlook.com |
+| Manager | madina.manager@icloud.com |
+
+## 1. How to install it yourself
 
 ### Online (InfinityFree, PHP + MySQL)
 
