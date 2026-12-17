@@ -6,6 +6,15 @@ SkyOps is one working information system for Air Astana. Passengers book and pay
 
 All customers, orders and stock in the system are made-up demo data. Payments run in test mode: no card is entered and no money is charged.
 
+## Team Contributions List
+| GitHub Username | Full Name | Role | My Contribution |
+|---|---|---|---|
+| zarinaospanova | Ospanova Zarina | Team Lead, BI & AI | Manager dashboard, KPI analytics, AI forecasting and documentation |
+| OVERLORDEX | Zhakyp Amir | Customer Side | Passenger interface, 2D/3D seat selection, Three.js, WebGL, booking, payment and chat assistant |
+| dauletRy | Ryskul Daulet | Database & ERP | Database architecture, 27 tables, data generation, booking transactions and deployment |
+| bdaniyar | Boranov Daniyar | SCM, CRM & Staff | API, authentication, inventory management, CRM, staff workspace and testing |
+| ullii04 | Elshibai Ulzhalgas | Business & Design | UI/UX design, responsive layout, business analysis, competitor research and presentation |
+
 ## Live demo
 
 **https://sky-ops.site.je**
